@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Later</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="title-container">
+        <img src="icons/icon128.png" alt="Later" class="title-icon">
+        <h1 class="title">Later</h1>
+      </div>
+      <div class="header-actions">
+        <button id="export-btn" class="icon-btn" title="Export">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+        </button>
+        <button id="import-btn" class="icon-btn" title="Import">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="search-container">
+      <input type="text" id="search-input" class="search-input" placeholder="Search links...">
+    </div>
+
+    <div class="content">
+      <div id="links-container" class="links-container"></div>
+      
+      <div class="section-divider">
+        <button id="seen-toggle" class="section-toggle">
+          <svg class="toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="9 18 15 12 9 6"/>
+          </svg>
+          <span class="font-poppins">You're done!</span>
+        </button>
+      </div>
+      
+      <div id="seen-container" class="seen-container" style="display:none;"></div>
+    </div>
+  </div>
+
+  <input type="file" id="import-file-input" accept=".json" style="display:none;">
+  <script src="sidepanel.js"></script>
+</body>
+</html>
