@@ -8,8 +8,12 @@ Save links for later with a clean, minimal interface. One click to save, one cli
 
 1. Right-click any link on a webpage
 2. Select "Later" from context menu
+
+![alt text](image-1.png)
+
 3. Link is instantly saved to your timeline (newest first)
 
+![alt text](<image.png>)
 ### Managing Links
 
 1. Click the extension icon to open side panel
